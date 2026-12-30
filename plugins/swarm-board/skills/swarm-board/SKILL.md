@@ -132,3 +132,8 @@ user. Never remove a user workspace or an unfamiliar directory.
 Report one `PASS`, `ISSUES` or `BLOCKED` with the outcome, changed paths,
 checks, material peer decisions, retries and remaining gaps. Claim `PASS`
 only when the integrated evidence satisfies the request.
+
+## Attribution
+
+Adapted from the `swarm` workflow in [am-will/swarms](https://github.com/am-will/swarms).
+Portions copyright (c) am-will and contributors. Distributed under the [MIT License](LICENSE).
