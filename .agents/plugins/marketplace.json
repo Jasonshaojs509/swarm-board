@@ -1,0 +1,20 @@
+{
+  "name": "swarm-board-tools",
+  "interface": {
+    "displayName": "Swarm Board Tools"
+  },
+  "plugins": [
+    {
+      "name": "swarm-board",
+      "source": {
+        "source": "local",
+        "path": "./plugins/swarm-board"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

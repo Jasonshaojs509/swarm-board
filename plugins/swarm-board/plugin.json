@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "swarm-board",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "https://github.com/Jasonshaojs509/swarm-board",
+  "homepage": "https://github.com/Jasonshaojs509/swarm-board",
+  "author": { "name": "Jasonshaojs509" },
+  "description": "Coordinate coding agents through a shared local SQLite task board.",
+  "keywords": ["multi-agent", "handoffs", "sqlite", "code-review"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Swarm Board",
+        "shortDescription": "A task board for coding agents",
+        "longDescription": "Give coding agents a shared task board for implementation, debugging and review. Workers claim ready tasks, send findings to peers, and hand work to each other. The lead checks the integrated result. Requires Python 3 with SQLite, local command execution, shared storage and subagent tools for team coordination. Agents read messages when they sync. File claims coordinate cooperating workers and do not enforce operating system permissions.",
+        "category": "Developer Tools",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "Use Swarm Board to have agents investigate a failing test and independently verify the cause without changing files.",
+          "Use Swarm Board to coordinate a pagination fix and have another agent test full and partial final pages."
+        ]
+      },
+      "review": {
+        "prompts": [
+          "Use Swarm Board with two agents to design a paginated response and have a reviewer question the full final page case. Show the handoff and evidence. Do not edit project files.",
+          "Use Swarm Board to have agents review this project's test coverage. Ask peers to verify any suspected gap and report the evidence without editing the project."
+        ]
+      },
+      "publication": {
+        "release_notes": "Initial release with atomic task claims, dependency checks, peer messages, handoffs and integrated verification."
+      }
+    }
+  }
+}
